@@ -1,0 +1,51 @@
+body {
+    background-color: #1a1a1a; /* warna gelap */
+    font-family: Arial, sans-serif;
+}
+
+.wadah-hp {
+    background-color: #2a2a2a;
+    max-width: 350px; /* Kunci ukuran HP! */
+    margin: 50px auto; /* Ketengah Layar */
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.foto-bulat {
+    width: 100px;
+    height: 100px; /* menjaga foto tetap bulat simetris */
+    object-fit: cover; /* agar foto tidak gepeng */
+    border-radius: 50%; /* membuat foto melingkar sempurna */
+    border: 3px solid #00ffcc; /* garis pinggir warna neon */
+}
+
+/* Diubah ke .Jenjen agar cocok dengan class di HTML kamu */
+.Jenjen {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.bio-singkat {
+    color: #aaaaaa;
+    margin-bottom: 25px; /* jarak antara bio dan tombol pertama */
+}
+
+.tombol-link {
+    display: block; /* agar tombol turun kebawah, tidak sejajar */
+    background-color: #00ffcc; /* warna latar tombol senada dengan border foto */
+    color: black;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 25px; /* bentuk pil membulat */
+    text-decoration: none; /* menghilangkan garis bawah */
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Efek saat tombol disentuh kursor */
+.tombol-link:hover {
+    background-color: #ffffff; /* berubah jadi putih terang */
+    transform: scale(1.05); /* tombol sedikit membesar */
+    box-shadow: 0 0 15px #00ffcc; /* efek menyala (glow) warna neon */
+}
